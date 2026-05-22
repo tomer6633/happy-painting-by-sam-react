@@ -1,0 +1,25 @@
+export const business = {
+  name: "Happy Painting by Sam",
+  tagline: "Fresh Walls. Clean Results. Happy Homes.",
+  subtagline: "London's trusted residential and commercial painter. Neat, reliable, and priced fairly — every room, every time.",
+  phone: "+15194956076",
+  phoneDisplay: "📞 519-495-6076",
+  city: "London, ON",
+  address: "Serving London & Surrounding Areas",
+  instagram: "",
+  facebook: "https://facebook.com/happypaintingbysam",
+  hours: "Mon–Sat: 8am–6pm",
+  rating: "4.9",
+  reviewCount: "40+",
+  services: [
+    { id: "interior-painting", name: "Interior Painting", description: "Walls, ceilings, trim and doors painted with precision. We prep every surface, protect your floors and furniture, and leave zero mess behind.", image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80", price: "Free Estimate" },
+    { id: "exterior-painting", name: "Exterior Painting", description: "Curb appeal that lasts. We use premium exterior coatings built for Ontario winters — your home will look fresh for years.", image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800&q=80", price: "Free Estimate" },
+    { id: "commercial-painting", name: "Commercial Painting", description: "Offices, retail spaces, stairwells and common areas. We work around your schedule and complete jobs with minimal disruption.", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80", price: "Free Estimate" },
+    { id: "cabinet-refinishing", name: "Cabinet & Trim Refinishing", description: "Give your kitchen a fresh look without a full reno. Professionally repainted cabinets and trim at a fraction of the replacement cost.", image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80", price: "Free Estimate" },
+  ],
+  reviews: [
+    { name: "Karen T.", text: "Sam did an incredible job painting our entire main floor. He was on time every day, so tidy and the finish is absolutely perfect. We are thrilled with the results.", rating: 5 },
+    { name: "Mike D.", text: "Best painter in London, hands down. Fair price, quality work and he finished ahead of schedule. I have already recommended him to three of my neighbours.", rating: 5 },
+    { name: "Joanna W.", text: "Sam painted our exterior and it completely transformed the house. He power-washed, primed and applied two coats. Looks brand new. Extremely happy with everything.", rating: 5 },
+  ],
+}
